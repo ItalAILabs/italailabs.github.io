@@ -14,6 +14,17 @@ author_bio: "I am a PhD student in Artificial Intelligence at Sapienza Universit
 read_time: "11 min read"
 ---
 
+<style>
+/* experiment: author's boxed-math design, scoped to this post only */
+.post-body .equation { display: flex; justify-content: center; align-items: center; margin: 2rem 0; padding: 1.5rem; overflow-x: auto; border: 1px solid rgba(52,20,125,.18); border-radius: 14px; background: #eeeadf; color: #34147d; }
+.post-body .math-expression { display: inline-flex; align-items: center; gap: .38em; white-space: nowrap; font: italic 1.55rem/1.15 "Cambria Math", "Times New Roman", serif; }
+.post-body .math-expression sub { font-size: .65em; line-height: 0; }
+.post-body .math-expression .operator { padding: 0 .1em; font-style: normal; }
+.post-body .fraction { display: inline-flex; flex-direction: column; align-items: stretch; text-align: center; line-height: 1; vertical-align: middle; }
+.post-body .fraction .numerator { padding: 0 .3em .14em; border-bottom: 1.5px solid currentColor; }
+.post-body .fraction .denominator { padding: .14em .3em 0; }
+</style>
+
 On November 12, Jensen Huang stepped down as CEO of NVIDIA following reports concerning his private life and a subsequent investigation into potential national security implications. Eleven days later, the board announced his reinstatement.
 
 Yesterday, another incident attracted attention in Silicon Valley. Adrian Vellner, co-founder and CTO of Norvexa AI, a San Francisco-based startup specializing in inference optimization, was reportedly caught stealing NVIDIA H100 GPUs from his company's hardware inventory. Images from a surveillance camera in the company's server room appeared on X, allegedly leading to his dismissal.
@@ -36,11 +47,15 @@ Flow matching offers a particularly useful perspective for understanding this pr
 
 {% inline_img "assets/images/posts/generative-ai-safety/flow-matching-vector-field.gif" "Animation of a learned vector field transporting samples from an initial noise distribution toward a target data distribution" "Flow matching learns a time-dependent vector field that transports samples from noise toward the data distribution." %}
 
-<div class="math-block">
-$$ \frac{dz_t}{dt} = v_\theta(z_t, t, p) $$
+<div class="equation" role="math" aria-label="The derivative of z sub t with respect to t equals v theta of z sub t, t, and p">
+  <span class="math-expression" aria-hidden="true">
+    <span class="fraction"><span class="numerator">dz<sub>t</sub></span><span class="denominator">dt</span></span>
+    <span class="operator">=</span>
+    <span>v<sub>θ</sub>(z<sub>t</sub>, t, p)</span>
+  </span>
 </div>
 
-where <span class="kdmath">$z_t$</span> denotes the current latent representation, <span class="kdmath">$t$</span> is the generation time, <span class="kdmath">$p$</span> is the textual conditioning, and <span class="kdmath">$v_\theta$</span> is the velocity field parameterized by the neural network.
+where <em>z<sub>t</sub></em> denotes the current latent representation, <em>t</em> is the generation time, <em>p</em> is the textual conditioning, and <em>v<sub>θ</sub></em> is the velocity field parameterized by the neural network.
 
 Starting from Gaussian noise, we numerically integrate this equation to obtain a sample from the learned distribution.
 
@@ -92,11 +107,15 @@ We extend the conventional formulation of steering vectors by introducing a stat
 
 Conceptually, the controlled generation process can be expressed as:
 
-<div class="math-block">
-$$ v_\theta(z_t, t, p) + \lambda\, s(z_t, t) $$
+<div class="equation" role="math" aria-label="v theta of z sub t, t, and p, plus lambda times s of z sub t and t">
+  <span class="math-expression" aria-hidden="true">
+    <span>v<sub>θ</sub>(z<sub>t</sub>, t, p)</span>
+    <span class="operator">+</span>
+    <span>λs(z<sub>t</sub>, t)</span>
+  </span>
 </div>
 
-where <span class="kdmath">$s(z_t, t)$</span> represents the adaptive steering field and <span class="kdmath">$\lambda$</span> controls the strength of the intervention.
+where <em>s(z<sub>t</sub>, t)</em> represents the adaptive steering field and <em>λ</em> controls the strength of the intervention.
 
 The distinction is important: the correction depends on the current position along the generative trajectory. This allows the intervention to respond to the evolving representation rather than applying the same modification throughout inference.
 

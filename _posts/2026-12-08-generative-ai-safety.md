@@ -4,6 +4,7 @@ title: "Diffusion, Flow Matching, and the Challenge of Making Generative AI Safe
 description: "How can we preserve the creative potential of generative AI while making harmful, abusive, or deceptive content harder to produce?"
 image: "/assets/images/posts/generative-ai-safety/blog_italai_hook.png"
 hero_image: "/assets/images/posts/generative-ai-safety/blog_italai_hook.png"
+hero_full_height: true
 category: "Generative AI"
 excerpt: "From unlearning to adaptive steering: why making generative models safer is a control problem, and what that changes."
 published_in_blog: true

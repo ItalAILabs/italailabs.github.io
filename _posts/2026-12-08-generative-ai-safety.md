@@ -8,10 +8,10 @@ category: "Generative AI"
 excerpt: "From unlearning to adaptive steering: why making generative models safer is a control problem, and what that changes."
 published_in_blog: true
 author: "Simone Facchiano"
+author_role: "PhD Student in Artificial Intelligence"
+author_bio: "I am a PhD student in Artificial Intelligence at Sapienza University of Rome supervised by Prof. Fabio Galasso and Prof. Emanuele Rodolà. I was a visiting researcher at the Max Planck Institute for Informatics, supervised by Prof. Dr. Bernt Schiele, where I worked on steering, inversion and editing on Flow Matching Models. My research focuses on making Diffusion and Flow models more controllable."
 read_time: "11 min read"
 ---
-
-{% inline_img "assets/images/posts/generative-ai-safety/blog_italai_hook.png" "A fictional social media post showing surveillance footage of a person stealing graphics cards from an AI startup" "AI-generated image created for illustration. The company, account, incident, and person depicted are fictional." %}
 
 On November 12, Jensen Huang stepped down as CEO of NVIDIA following reports concerning his private life and a subsequent investigation into potential national security implications. Eleven days later, the board announced his reinstatement.
 

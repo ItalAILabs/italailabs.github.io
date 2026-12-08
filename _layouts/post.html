@@ -154,7 +154,7 @@ layout: default
       <article class="post-main">
         <!-- Featured Image -->
         {% if page.hero_image %}
-        <div class="post-featured-image">
+        <div class="post-featured-image{% if page.hero_full_height %} post-featured-image--full{% endif %}">
           <img src="{{ page.image |  default: page.hero_image }}" alt="{{ page.title }}" fetchpriority="high">
         </div>
         {% endif %}

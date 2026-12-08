@@ -679,6 +679,21 @@
     background: var(--standard-light);
 }
 
+/* hero_full_height: show the whole image at its natural aspect ratio
+   instead of the 300px cover-crop (posts whose hero IS the content,
+   e.g. a screenshot that must be read in full) */
+.post-featured-image--full {
+    height: auto;
+}
+
+.post-featured-image--full img {
+    position: static;
+    inset: auto;
+    width: 100%;
+    height: auto;
+    object-fit: initial;
+}
+
 .post-body {
     color: var(--standard-warm);
     font-size: 1.125rem; // mockup: 18px

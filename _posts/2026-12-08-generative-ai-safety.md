@@ -10,12 +10,13 @@ excerpt: "From unlearning to adaptive steering: why making generative models saf
 published_in_blog: true
 author: "Simone Facchiano"
 author_role: "PhD Student in Artificial Intelligence, Sapienza University · ItalAI collaborator"
-author_bio: "PhD student in Artificial Intelligence at Sapienza University of Rome supervised by Prof. Fabio Galasso and Prof. Emanuele Rodolà. Expert in Computer Vision, with a research focus on making Diffusion and Flow models more controllable. In 2026, Simone was a visiting researcher at the Max Planck Institute for Informatics, supervised by Prof. Dr. Bernt Schiele, where he worked on steering, inversion and editing on Flow Matching Models."
+author_bio: "PhD student in Artificial Intelligence at Sapienza University of Rome supervised by Prof. Fabio Galasso and Prof. Emanuele Rodolà. Expert in Computer Vision, with a research focus on making Diffusion and Flow models more controllable.\nIn 2026, Simone was a visiting researcher at the Max Planck Institute for Informatics, supervised by Prof. Dr. Bernt Schiele, where he worked on steering, inversion and editing on Flow Matching Models."
 read_time: "11 min read"
 ---
 
 <style>
 /* experiment: author's boxed-math design, scoped to this post only */
+.post-author p { white-space: pre-line; }
 .post-body .equation { display: flex; justify-content: center; align-items: center; margin: 2rem 0; padding: 1.5rem; overflow-x: auto; border-radius: 14px; background: #eeeadf; color: #34147d; }
 .post-body .math-expression { display: inline-flex; align-items: center; gap: .38em; white-space: nowrap; font: italic 1.55rem/1.15 "Cambria Math", "Times New Roman", serif; }
 .post-body .math-expression sub { font-size: .65em; line-height: 0; }

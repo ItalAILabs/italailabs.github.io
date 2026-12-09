@@ -2,9 +2,10 @@
 layout: post
 title: "Diffusion, Flow Matching, and the Challenge of Making Generative AI Safer"
 description: "How can we preserve the creative potential of generative AI while making harmful, abusive, or deceptive content harder to produce?"
-image: "/assets/images/posts/generative-ai-safety/blog_italai_hook.png"
-hero_image: "/assets/images/posts/generative-ai-safety/blog_italai_hook.png"
+image: "/assets/images/posts/generative-ai-safety/vector_field_merged.svg"
+hero_image: "/assets/images/posts/generative-ai-safety/vector_field_merged.svg"
 hero_full_height: true
+author_image: "/assets/images/posts/generative-ai-safety/simone-facchiano.png"
 category: "Generative AI"
 excerpt: "From unlearning to adaptive steering: why making generative models safer is a control problem, and what that changes."
 published_in_blog: true
@@ -24,6 +25,8 @@ read_time: "11 min read"
 .post-body .fraction .numerator { padding: 0 .3em .14em; border-bottom: 1.5px solid currentColor; }
 .post-body .fraction .denominator { padding: .14em .3em 0; }
 </style>
+
+{% inline_img "assets/images/posts/generative-ai-safety/blog_italai_hook.png" "A fictional social media post showing surveillance footage of a person stealing graphics cards from an AI startup" "AI-generated image created for illustration. The company, account, incident, and person depicted are fictional." %}
 
 On November 12, Jensen Huang stepped down as CEO of NVIDIA following reports concerning his private life and a subsequent investigation into potential national security implications. Eleven days later, the board announced his reinstatement.
 

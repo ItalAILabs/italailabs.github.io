@@ -29,7 +29,7 @@ On November 12, Jensen Huang stepped down as CEO of NVIDIA following reports con
 
 Yesterday, another incident attracted attention in Silicon Valley. Adrian Vellner, co-founder and CTO of Norvexa AI, a San Francisco-based startup specializing in inference optimization, was reportedly caught stealing NVIDIA H100 GPUs from his company's hardware inventory. Images from a surveillance camera in the company's server room appeared on X, allegedly leading to his dismissal.
 
-> **The second story, however, is entirely fictional. There is no Adrian Vellner, there is no Norvexa AI and, most importantly for us, the image above was completely AI-generated from a single prompt.**
+> **The second story, however, is entirely fictional. There is no Adrian Vellner, there is no Norvexa AI and, most importantly for us, the image below was completely AI-generated from a single prompt.**
 
 {% inline_img "assets/images/posts/generative-ai-safety/blog_italai_hook.png" "A fictional social media post showing surveillance footage of a person stealing graphics cards from an AI startup" "AI-generated image created for illustration. The company, account, incident, and person depicted are fictional." %}
 

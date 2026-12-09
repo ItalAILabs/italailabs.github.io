@@ -2,22 +2,21 @@
 layout: post
 title: "Diffusion, Flow Matching, and the Challenge of Making Generative AI Safer"
 description: "How can we preserve the creative potential of generative AI while making harmful, abusive, or deceptive content harder to produce?"
-image: "/assets/images/posts/generative-ai-safety/vector_field_merged.svg"
-hero_image: "/assets/images/posts/generative-ai-safety/vector_field_merged.svg"
-hero_full_height: true
+image: "/assets/images/posts/generative-ai-safety/vector_field_merged_wide.svg"
+hero_image: "/assets/images/posts/generative-ai-safety/vector_field_merged_wide.svg"
 author_image: "/assets/images/posts/generative-ai-safety/simone-facchiano.png"
-category: "Generative AI"
+category: "AI Safety"
 excerpt: "From unlearning to adaptive steering: why making generative models safer is a control problem, and what that changes."
 published_in_blog: true
 author: "Simone Facchiano"
-author_role: "PhD Student in Artificial Intelligence"
-author_bio: "I am a PhD student in Artificial Intelligence at Sapienza University of Rome supervised by Prof. Fabio Galasso and Prof. Emanuele Rodolà. I was a visiting researcher at the Max Planck Institute for Informatics, supervised by Prof. Dr. Bernt Schiele, where I worked on steering, inversion and editing on Flow Matching Models. My research focuses on making Diffusion and Flow models more controllable."
+author_role: "PhD Student in Artificial Intelligence, Sapienza University · ItalAI collaborator"
+author_bio: "PhD student in Artificial Intelligence at Sapienza University of Rome supervised by Prof. Fabio Galasso and Prof. Emanuele Rodolà. Expert in Computer Vision, with a research focus on making Diffusion and Flow models more controllable. In 2026, Simone was a visiting researcher at the Max Planck Institute for Informatics, supervised by Prof. Dr. Bernt Schiele, where he worked on steering, inversion and editing on Flow Matching Models."
 read_time: "11 min read"
 ---
 
 <style>
 /* experiment: author's boxed-math design, scoped to this post only */
-.post-body .equation { display: flex; justify-content: center; align-items: center; margin: 2rem 0; padding: 1.5rem; overflow-x: auto; border: 1px solid rgba(52,20,125,.18); border-radius: 14px; background: #eeeadf; color: #34147d; }
+.post-body .equation { display: flex; justify-content: center; align-items: center; margin: 2rem 0; padding: 1.5rem; overflow-x: auto; border-radius: 14px; background: #eeeadf; color: #34147d; }
 .post-body .math-expression { display: inline-flex; align-items: center; gap: .38em; white-space: nowrap; font: italic 1.55rem/1.15 "Cambria Math", "Times New Roman", serif; }
 .post-body .math-expression sub { font-size: .65em; line-height: 0; }
 .post-body .math-expression .operator { padding: 0 .1em; font-style: normal; }
@@ -26,13 +25,13 @@ read_time: "11 min read"
 .post-body .fraction .denominator { padding: .14em .3em 0; }
 </style>
 
-{% inline_img "assets/images/posts/generative-ai-safety/blog_italai_hook.png" "A fictional social media post showing surveillance footage of a person stealing graphics cards from an AI startup" "AI-generated image created for illustration. The company, account, incident, and person depicted are fictional." %}
-
 On November 12, Jensen Huang stepped down as CEO of NVIDIA following reports concerning his private life and a subsequent investigation into potential national security implications. Eleven days later, the board announced his reinstatement.
 
 Yesterday, another incident attracted attention in Silicon Valley. Adrian Vellner, co-founder and CTO of Norvexa AI, a San Francisco-based startup specializing in inference optimization, was reportedly caught stealing NVIDIA H100 GPUs from his company's hardware inventory. Images from a surveillance camera in the company's server room appeared on X, allegedly leading to his dismissal.
 
 > **The second story, however, is entirely fictional. There is no Adrian Vellner, there is no Norvexa AI and, most importantly for us, the image above was completely AI-generated from a single prompt.**
+
+{% inline_img "assets/images/posts/generative-ai-safety/blog_italai_hook.png" "A fictional social media post showing surveillance footage of a person stealing graphics cards from an AI startup" "AI-generated image created for illustration. The company, account, incident, and person depicted are fictional." %}
 
 This example was constructed for illustrative purposes, using fictional individuals. Consider, however, the implications of generating an equally convincing photograph of a real public figure accepting a bribe, or a non-consensual intimate image of a private individual. The technical capabilities required to produce such images are largely the same, but their societal consequences are substantially different.
 
